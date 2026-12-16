@@ -3,7 +3,7 @@ package systemd
 import (
 	"context"
 
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 )
 
 // RefreshUsers instructs systemd-sysusers to re-scan and re-apply user definitions.

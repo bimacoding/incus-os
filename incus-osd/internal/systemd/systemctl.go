@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 )
 
 // KillUnit kills the systemd unit(s) using the specified signal.

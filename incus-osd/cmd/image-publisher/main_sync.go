@@ -20,7 +20,7 @@ import (
 	"time"
 
 	ghapi "github.com/google/go-github/v84/github"
-	"github.com/lxc/incus/v7/shared/osarch"
+	"github.com/bimacoding/hyperve/v7/shared/osarch"
 	"github.com/spf13/cobra"
 	"golang.org/x/sync/errgroup"
 

@@ -4,7 +4,7 @@ import (
 	"context"
 	"os"
 
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 )
 
 // Generate a detached signature if provided with a signing certificate.

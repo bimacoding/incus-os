@@ -7,7 +7,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/lxc/incus/v7/shared/units"
+	"github.com/bimacoding/hyperve/v7/shared/units"
 
 	"github.com/lxc/incus-os/incus-osd/api"
 )

@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	cli "github.com/lxc/incus/v7/shared/cmd"
+	cli "github.com/bimacoding/hyperve/v7/shared/cmd"
 	"github.com/spf13/cobra"
 
 	"github.com/lxc/incus-os/incus-osd/api"

@@ -14,7 +14,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 )
 
 // VerifyExtension takes the filename of a sysext image and verifies its basic format is correct,

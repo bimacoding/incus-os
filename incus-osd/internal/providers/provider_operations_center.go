@@ -22,9 +22,9 @@ import (
 	"time"
 
 	ocapi "github.com/FuturFusion/operations-center/shared/api"
-	incusapi "github.com/lxc/incus/v7/shared/api"
-	"github.com/lxc/incus/v7/shared/osarch"
-	incustls "github.com/lxc/incus/v7/shared/tls"
+	incusapi "github.com/bimacoding/hyperve/v7/shared/api"
+	"github.com/bimacoding/hyperve/v7/shared/osarch"
+	incustls "github.com/bimacoding/hyperve/v7/shared/tls"
 
 	"github.com/lxc/incus-os/incus-osd/api"
 	apiupdate "github.com/lxc/incus-os/incus-osd/api/images"

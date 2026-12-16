@@ -10,7 +10,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 )
 
 // UKIVersions holds information about the UKI images present under /boot/EFI/Linux/.

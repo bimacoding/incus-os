@@ -12,10 +12,10 @@ import (
 	"sort"
 	"strings"
 
-	incusapi "github.com/lxc/incus/v7/shared/api"
-	"github.com/lxc/incus/v7/shared/ask"
-	cli "github.com/lxc/incus/v7/shared/cmd"
-	"github.com/lxc/incus/v7/shared/termios"
+	incusapi "github.com/bimacoding/hyperve/v7/shared/api"
+	"github.com/bimacoding/hyperve/v7/shared/ask"
+	cli "github.com/bimacoding/hyperve/v7/shared/cmd"
+	"github.com/bimacoding/hyperve/v7/shared/termios"
 	"github.com/spf13/cobra"
 	"go.yaml.in/yaml/v4"
 )

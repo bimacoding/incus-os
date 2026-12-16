@@ -13,7 +13,7 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/lxc/incus/v7/shared/revert"
+	"github.com/bimacoding/hyperve/v7/shared/revert"
 
 	"github.com/lxc/incus-os/incus-osd/api"
 )

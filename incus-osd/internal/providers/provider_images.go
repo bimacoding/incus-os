@@ -22,7 +22,7 @@ import (
 
 	ocapi "github.com/FuturFusion/operations-center/shared/api"
 	"github.com/google/uuid"
-	"github.com/lxc/incus/v7/shared/osarch"
+	"github.com/bimacoding/hyperve/v7/shared/osarch"
 
 	apiupdate "github.com/lxc/incus-os/incus-osd/api/images"
 	"github.com/lxc/incus-os/incus-osd/certs"

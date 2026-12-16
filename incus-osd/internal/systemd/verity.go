@@ -12,7 +12,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 	"github.com/smallstep/pkcs7"
 
 	"github.com/lxc/incus-os/incus-osd/internal/keyring"

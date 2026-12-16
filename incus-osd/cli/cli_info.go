@@ -7,9 +7,9 @@ import (
 	"strings"
 	"time"
 
-	incusapi "github.com/lxc/incus/v7/shared/api"
-	cli "github.com/lxc/incus/v7/shared/cmd"
-	"github.com/lxc/incus/v7/shared/units"
+	incusapi "github.com/bimacoding/hyperve/v7/shared/api"
+	cli "github.com/bimacoding/hyperve/v7/shared/cmd"
+	"github.com/bimacoding/hyperve/v7/shared/units"
 	"github.com/spf13/cobra"
 
 	"github.com/lxc/incus-os/incus-osd/api"

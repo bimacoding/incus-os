@@ -24,9 +24,9 @@ import (
 	"syscall"
 	"time"
 
-	incusapi "github.com/lxc/incus/v7/shared/api"
-	"github.com/lxc/incus/v7/shared/revert"
-	"github.com/lxc/incus/v7/shared/subprocess"
+	incusapi "github.com/bimacoding/hyperve/v7/shared/api"
+	"github.com/bimacoding/hyperve/v7/shared/revert"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 	"golang.org/x/sys/unix"
 
 	"github.com/lxc/incus-os/incus-osd/api"

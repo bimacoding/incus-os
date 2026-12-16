@@ -3,8 +3,8 @@ package cli
 import (
 	"fmt"
 
-	incusapi "github.com/lxc/incus/v7/shared/api"
-	"github.com/lxc/incus/v7/shared/units"
+	incusapi "github.com/bimacoding/hyperve/v7/shared/api"
+	"github.com/bimacoding/hyperve/v7/shared/units"
 	"github.com/spf13/cobra"
 
 	"github.com/lxc/incus-os/incus-osd/api"

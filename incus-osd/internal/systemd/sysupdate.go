@@ -12,7 +12,7 @@ import (
 	"strings"
 
 	"github.com/foxboron/go-uefi/authenticode"
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 	"golang.org/x/sys/unix"
 
 	"github.com/lxc/incus-os/incus-osd/internal/secureboot"

@@ -16,8 +16,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/lxc/incus/v7/shared/ask"
-	"github.com/lxc/incus/v7/shared/revert"
+	"github.com/bimacoding/hyperve/v7/shared/ask"
+	"github.com/bimacoding/hyperve/v7/shared/revert"
 	"github.com/spf13/cobra"
 	"go.yaml.in/yaml/v4"
 

@@ -14,7 +14,7 @@ import (
 	"time"
 
 	"github.com/google/go-eventlog/tcg"
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 
 	"github.com/lxc/incus-os/incus-osd/internal/kernel"
 	"github.com/lxc/incus-os/incus-osd/internal/power"

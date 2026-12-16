@@ -4,7 +4,7 @@ import (
 	"context"
 	"regexp"
 
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 )
 
 // PriorBootRelease queries the systemd journal to get the version of

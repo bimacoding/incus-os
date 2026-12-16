@@ -5,8 +5,8 @@ import (
 	"slices"
 	"strings"
 
-	incusapi "github.com/lxc/incus/v7/shared/api"
-	"github.com/lxc/incus/v7/shared/units"
+	incusapi "github.com/bimacoding/hyperve/v7/shared/api"
+	"github.com/bimacoding/hyperve/v7/shared/units"
 	"github.com/spf13/cobra"
 )
 

@@ -14,9 +14,9 @@ import (
 	"strings"
 	"time"
 
-	incusclient "github.com/lxc/incus/v7/client"
-	incusapi "github.com/lxc/incus/v7/shared/api"
-	"github.com/lxc/incus/v7/shared/subprocess"
+	incusclient "github.com/bimacoding/hyperve/v7/client"
+	incusapi "github.com/bimacoding/hyperve/v7/shared/api"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 
 	"github.com/lxc/incus-os/incus-osd/api"
 	apiseed "github.com/lxc/incus-os/incus-osd/api/seed"

@@ -15,7 +15,7 @@ import (
 	"time"
 
 	mmapi "github.com/FuturFusion/migration-manager/shared/api"
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 	"golang.org/x/sys/unix"
 
 	"github.com/lxc/incus-os/incus-osd/api"

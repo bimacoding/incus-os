@@ -81,7 +81,7 @@ the IncusOS repository cloned in your home directory, clone the Incus repository
     cd incus/
     ln -s ~/incus-os/incus-osd/cli/ .
 
-Then, update the import path of `cmd/incus/admin_os.go` from `github.com/lxc/incus-os/incus-osd/cli` to `github.com/lxc/incus/v7/cli`.
+Then, update the import path of `cmd/incus/admin_os.go` from `github.com/lxc/incus-os/incus-osd/cli` to `github.com/bimacoding/hyperve/v7/cli`.
 
 Finally, build the local Incus client:
 

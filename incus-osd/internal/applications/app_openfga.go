@@ -16,7 +16,7 @@ import (
 	"time"
 
 	syncconfig "github.com/FuturFusion/openfga-sync/shared/config"
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 	"go.yaml.in/yaml/v4"
 	"golang.org/x/sys/unix"
 

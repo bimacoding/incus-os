@@ -18,8 +18,8 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	incus "github.com/lxc/incus/v7/client"
-	incusapi "github.com/lxc/incus/v7/shared/api"
+	incus "github.com/bimacoding/hyperve/v7/client"
+	incusapi "github.com/bimacoding/hyperve/v7/shared/api"
 	"gopkg.in/ini.v1"
 
 	"github.com/lxc/incus-os/incus-osd/api"

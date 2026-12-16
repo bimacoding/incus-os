@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/lxc/incus/v7/shared/subprocess"
+	"github.com/bimacoding/hyperve/v7/shared/subprocess"
 	"tailscale.com/ipn/ipnstate"
 
 	"github.com/lxc/incus-os/incus-osd/api"
